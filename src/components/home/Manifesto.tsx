@@ -4,21 +4,14 @@ import { useRef } from "react";
 import Image from "next/image";
 import * as motion from "motion/react-client";
 import { useScroll, useTransform } from "motion/react";
-import { LineReveal, useRevealOnView } from "@/components/site/ScrollFx";
+import { LineReveal } from "@/components/site/ScrollFx";
 import { BrandSeal } from "@/components/BrandSeal";
 
 const plateTexturaPele = "/images/Frame 3525 (1).jpg";
 const plateDetalheClinica = "/images/Frame 3526 (1).jpg";
 
-const MANIFESTO =
-  "É encontrada em momentos de cuidado, em cada gesto pensado e no tempo que se dedica a si. Cada protocolo nasce de um diagnóstico real, não de uma tendência e devolve naturalidade, nunca perfeição artificial.";
-
 export function Manifesto() {
   const ref = useRef<HTMLElement>(null);
-  const paraRef = useRef<HTMLParagraphElement>(null);
-  // A cascata das palavras acende sozinha ao entrar na tela — transição CSS, não
-  // progresso de scroll, então não depende do rAF nem prende a rolagem.
-  const lit = useRevealOnView(paraRef, 0.35);
 
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const riseY = useTransform(scrollYProgress, [0, 1], [70, -70]);
@@ -53,23 +46,6 @@ export function Manifesto() {
           lines={["BELEZA É CONSEQUÊNCIA", "DE PELE SAUDÁVEL."]}
           className="mt-6 text-center font-display text-[clamp(2rem,5.4vw,7rem)] leading-[0.98] font-semibold tracking-[-0.02em] text-gold"
         />
-        <p
-          ref={paraRef}
-          data-reveal
-          className="mt-10 text-center font-display text-[clamp(1.25rem,3.4vw,3.25rem)] leading-[1.25] font-medium tracking-tight text-espresso"
-        >
-          {MANIFESTO.split(" ").map((word, i) => (
-            <span
-              key={i}
-              style={{ transitionDelay: `${i * 0.028}s` }}
-              className={`mr-[0.28em] inline-block transition-opacity duration-500 motion-reduce:opacity-100 motion-reduce:transition-none ${
-                lit ? "opacity-100" : "opacity-15"
-              }`}
-            >
-              {word}
-            </span>
-          ))}
-        </p>
       </div>
     </section>
   );
