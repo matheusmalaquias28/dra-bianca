@@ -223,3 +223,41 @@
 .blog-content:focus {
   outline: none;
 }
+
+/* ---------------------------------------------------------------------------
+   Revista (/revista) — páginas do flipbook (page-flip)
+--------------------------------------------------------------------------- */
+.revista-host .stf__parent {
+  filter: drop-shadow(0 30px 40px rgb(72 55 42 / 0.22)) drop-shadow(0 6px 10px rgb(72 55 42 / 0.12));
+}
+
+.revista-page {
+  overflow: hidden;
+  background-color: #fff;
+  user-select: none;
+}
+
+.revista-page img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* Sombra da lombada: dá volume ao centro da página dupla. */
+.revista-host[data-mode="spread"] .revista-page::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.revista-host[data-mode="spread"] .revista-page.is-left::after {
+  background: linear-gradient(to left, rgb(0 0 0 / 0.18), rgb(0 0 0 / 0.04) 6%, transparent 14%);
+}
+.revista-host[data-mode="spread"] .revista-page.is-right::after {
+  background: linear-gradient(to right, rgb(0 0 0 / 0.18), rgb(0 0 0 / 0.04) 6%, transparent 14%);
+}
+.revista-host[data-mode="spread"] .revista-page[data-density="hard"]::after {
+  background: none;
+}
