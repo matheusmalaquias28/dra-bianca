@@ -104,7 +104,7 @@ export function XerfSpotlight() {
 
           <div className="mt-10 flex flex-col items-center gap-5 sm:flex-row lg:justify-start">
             <Button href={clinics[0].whatsapp} variant="light" className="hover:text-espresso!">
-              Agendar avaliação de XERF
+              Agendar consulta médica
             </Button>
             <Link
               href={xerfPage}

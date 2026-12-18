@@ -102,7 +102,7 @@ export default async function TechPageRoute({ params }: { params: Promise<{ slug
             </InViewItem>
             <InViewItem className="mt-10 flex flex-wrap gap-3">
               <Button href={tech.whatsapp} variant="primary" external>
-                Agendar avaliação de {tech.name}
+                Agendar consulta médica
               </Button>
             </InViewItem>
           </div>

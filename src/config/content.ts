@@ -5,7 +5,7 @@ export function waFor(treatmentLabel: string) {
   const clinic = clinics[0];
   const base = clinic.whatsapp.split("?")[0];
   const text = encodeURIComponent(
-    `Olá, vim através do site e gostaria de agendar uma avaliação de ${treatmentLabel}.`,
+    `Olá, vim através do site e gostaria de agendar uma consulta médica sobre ${treatmentLabel}.`,
   );
   return `${base}?text=${text}`;
 }
@@ -233,7 +233,7 @@ export const concerns: Concern[] = [
   {
     id: "queda-cabelo",
     label: "Queda de Cabelo",
-    description: "Avaliação tricológica completa para entender a causa e desenhar o tratamento certo.",
+    description: "Consulta tricológica completa para entender a causa e desenhar o tratamento certo.",
     image: "/queda-de-cabelo.jpg",
   },
   {

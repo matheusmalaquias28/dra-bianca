@@ -18,7 +18,7 @@ export default function ContatoPage() {
       <div className="w-full">
         <SectionHeading
           eyebrow="Contato"
-          title="Vamos agendar sua avaliação"
+          title="Vamos agendar sua consulta médica"
           subtitle="Escolha a clínica mais perto de você e fale diretamente pelo WhatsApp — resposta rápida, sem intermediários."
         />
 

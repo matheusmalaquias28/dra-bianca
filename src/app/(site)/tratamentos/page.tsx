@@ -22,7 +22,7 @@ export default function TratamentosPage() {
           <SectionHeading
             eyebrow="Tratamentos"
             title="Um plano para cada objetivo"
-            subtitle="Do diagnóstico clínico aos procedimentos estéticos avançados, cada indicação nasce de uma avaliação individual."
+            subtitle="Do diagnóstico clínico aos procedimentos estéticos avançados, cada indicação nasce de uma consulta médica individual."
           />
         </div>
       </section>

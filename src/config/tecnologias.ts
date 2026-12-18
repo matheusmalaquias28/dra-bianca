@@ -52,11 +52,12 @@ const linearZ: TechPage = {
   image: "/equipamentos/linear-z-dra-bianca-de-franco.jpg",
   imageAlt: "Aparelho Linear Z de ultrassom microfocado no consultório da Dra. Bianca De Franco",
   summary:
-    "O Linear Z é uma tecnologia de ultrassom micro e macrofocado que estimula a produção de colágeno para tratar a flacidez. A dermatologista Dra. Bianca De Franco realiza o Linear Z em suas clínicas de Ipanema, no Rio de Janeiro, e de Niterói, em tratamentos faciais e corporais que buscam efeito lifting, firmeza e definição dos contornos — sem cortes e sem afastamento da rotina.",
+    "O Linear Z é uma tecnologia de ultrassom micro e macrofocado que estimula a produção de colágeno para tratar a flacidez. A dermatologista Dra. Bianca De Franco realiza o Linear Z em suas clínicas de Ipanema, no Rio de Janeiro, e de Niterói, em tratamentos faciais e corporais que buscam efeito lifting, firmeza e definição dos contornos — sem dor, sem cortes e sem afastamento da rotina.",
   howItWorks: [
     "O Linear Z emite feixes de ultrassom concentrados em pontos e profundidades controladas da pele. Nesses pontos, a energia gera um aquecimento preciso que estimula o organismo a produzir colágeno novo.",
     "Por trabalhar tanto com ultrassom microfocado quanto macrofocado, o Linear Z alcança camadas diferentes: das mais profundas, que sustentam o contorno do rosto, às mais superficiais, ligadas à textura e à firmeza da pele.",
     "O colágeno se reorganiza nas semanas seguintes. Por isso a evolução é gradual e progressiva, com aspecto natural.",
+    "O Linear Z não dói e, segundo o fabricante, é o ultrassom mais rápido do mundo atualmente — o que torna as sessões mais curtas e confortáveis.",
   ],
   indications: [
     "Flacidez leve a moderada do rosto e do pescoço",
@@ -72,12 +73,12 @@ const linearZ: TechPage = {
   },
   steps: [
     {
-      title: "Avaliação com a dermatologista",
-      text: "Na consulta, a Dra. Bianca avalia o grau de flacidez, a espessura da pele e o objetivo de cada paciente para decidir se o Linear Z é indicado e como desenhar o tratamento.",
+      title: "Consulta médica com a dermatologista",
+      text: "Na consulta médica, a Dra. Bianca avalia o grau de flacidez, a espessura da pele e o objetivo de cada paciente para decidir se o Linear Z é indicado e como desenhar o tratamento.",
     },
     {
       title: "Aplicação",
-      text: "O procedimento é feito no consultório. Pode haver sensação de calor ou desconforto pontual durante os disparos, variável de pessoa para pessoa.",
+      text: "O procedimento é feito no consultório e não dói. Como o Linear Z é, segundo o fabricante, o ultrassom mais rápido do mundo atualmente, a aplicação é ágil.",
     },
     {
       title: "Depois do Linear Z",
@@ -89,7 +90,7 @@ const linearZ: TechPage = {
     },
   ],
   combines:
-    "O Linear Z pode ser combinado à radiofrequência XERF, a bioestimuladores de colágeno e à toxina botulínica em um plano de tratamento da flacidez. A combinação ideal é definida pela Dra. Bianca De Franco na avaliação.",
+    "O Linear Z pode ser combinado à radiofrequência XERF, a bioestimuladores de colágeno e à toxina botulínica em um plano de tratamento da flacidez. A combinação ideal é definida pela Dra. Bianca De Franco na consulta médica.",
   faq: [
     {
       q: "O que é o Linear Z?",
@@ -97,7 +98,7 @@ const linearZ: TechPage = {
     },
     {
       q: "Onde fazer Linear Z no Rio de Janeiro?",
-      a: "A dermatologista Dra. Bianca De Franco realiza o Linear Z na clínica de Ipanema (Rua Visconde de Pirajá, 608) e na clínica de Niterói (Icaraí). O agendamento da avaliação é feito pelo WhatsApp.",
+      a: "A dermatologista Dra. Bianca De Franco realiza o Linear Z na clínica de Ipanema (Rua Visconde de Pirajá, 608) e na clínica de Niterói (Icaraí). O agendamento da consulta médica é feito pelo WhatsApp.",
     },
     {
       q: "Linear Z é a mesma coisa que ultrassom microfocado?",
@@ -105,7 +106,7 @@ const linearZ: TechPage = {
     },
     {
       q: "O Linear Z dói?",
-      a: "A sensibilidade varia de pessoa para pessoa e de área para área. É comum sentir calor ou desconforto pontual durante os disparos. A dermatologista ajusta a aplicação para que o procedimento seja o mais confortável possível.",
+      a: "Não. O Linear Z não dói, e por ser, segundo o fabricante, o ultrassom mais rápido do mundo atualmente, a sessão também é rápida e confortável.",
     },
     {
       q: "Quando aparece o resultado do Linear Z?",
@@ -138,7 +139,7 @@ const xerf: TechPage = {
     "O XERF é uma tecnologia de radiofrequência que aquece as camadas profundas da pele para estimular a produção de colágeno, contribuindo para a firmeza e a qualidade da pele. A dermatologista Dra. Bianca De Franco realiza o XERF em suas clínicas de Ipanema, no Rio de Janeiro, e de Niterói, no rosto e no corpo, com aplicação confortável e sem afastamento da rotina.",
   howItWorks: [
     "O XERF transmite energia de radiofrequência para a pele, gerando um aquecimento controlado das camadas profundas.",
-    "Esse aquecimento estimula as fibras de colágeno e a produção de colágeno novo, que dá sustentação e firmeza à pele.",
+    "Esse aquecimento estimula a pele a produzir e reorganizar o colágeno, que dá sustentação e firmeza à pele. Dessa forma, o XERF contribui para o reposicionamento da pele.",
     "Os efeitos aparecem de forma progressiva, conforme o colágeno se renova nas semanas seguintes à aplicação.",
   ],
   indications: [
@@ -155,8 +156,8 @@ const xerf: TechPage = {
   },
   steps: [
     {
-      title: "Avaliação com a dermatologista",
-      text: "Na consulta, a Dra. Bianca avalia a pele, o grau de flacidez e o objetivo de cada paciente para indicar o XERF e definir as áreas e a intensidade da aplicação.",
+      title: "Consulta médica com a dermatologista",
+      text: "Na consulta médica, a Dra. Bianca avalia a pele, o grau de flacidez e o objetivo de cada paciente para indicar o XERF e definir as áreas e a intensidade da aplicação.",
     },
     {
       title: "Aplicação",
@@ -172,7 +173,7 @@ const xerf: TechPage = {
     },
   ],
   combines:
-    "O XERF pode ser associado ao ultrassom microfocado Linear Z, a bioestimuladores de colágeno, a skinboosters e a lasers em um plano de rejuvenescimento. A combinação ideal é definida pela Dra. Bianca De Franco na avaliação.",
+    "O XERF pode ser associado ao ultrassom microfocado Linear Z, a bioestimuladores de colágeno, a skinboosters e a lasers em um plano de rejuvenescimento. A combinação ideal é definida pela Dra. Bianca De Franco na consulta médica.",
   faq: [
     {
       q: "O que é o XERF?",
@@ -180,7 +181,7 @@ const xerf: TechPage = {
     },
     {
       q: "Onde fazer XERF no Rio de Janeiro?",
-      a: "A dermatologista Dra. Bianca De Franco realiza o XERF na clínica de Ipanema (Rua Visconde de Pirajá, 608) e na clínica de Niterói (Icaraí). O agendamento da avaliação é feito pelo WhatsApp.",
+      a: "A dermatologista Dra. Bianca De Franco realiza o XERF na clínica de Ipanema (Rua Visconde de Pirajá, 608) e na clínica de Niterói (Icaraí). O agendamento da consulta médica é feito pelo WhatsApp.",
     },
     {
       q: "O XERF dói?",
