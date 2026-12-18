@@ -1,7 +1,7 @@
 import { clinics } from "./site";
 
 /** Monta um link de WhatsApp da clínica Ipanema com mensagem pré-preenchida por tratamento. */
-function waFor(treatmentLabel: string) {
+export function waFor(treatmentLabel: string) {
   const clinic = clinics[0];
   const base = clinic.whatsapp.split("?")[0];
   const text = encodeURIComponent(
@@ -34,7 +34,7 @@ export const treatments: Treatment[] = [
     id: "linear-z",
     label: "Ultrassom Microfocado · Linear Z",
     category: "Rosto",
-    description: "Lifting não cirúrgico que estimula colágeno e redefine o contorno facial.",
+    description: "Lifting não cirúrgico com o Linear Z, que estimula colágeno e redefine o contorno facial.",
     href: waFor("Ultrassom Microfocado Linear Z"),
     image: "/procedimentos/ultrassom-microfocado-linear-z-dra-bianca-de-franco.jpg",
   },
@@ -157,6 +157,10 @@ export type Technology = {
   name: string;
   description: string;
   image: string;
+  /** Página própria da tecnologia, quando existir (ver config/tecnologias.ts). */
+  href?: string;
+  /** Nome curto usado no texto do link ("Saiba mais sobre o XERF"). */
+  shortName?: string;
 };
 
 export const technologies: Technology[] = [
@@ -173,6 +177,8 @@ export const technologies: Technology[] = [
     description:
       "Radiofrequência que estimula colágeno e promove firmeza, com conforto e sem tempo de recuperação.",
     image: "/equipamentos/xerf-radiofrequencia-dra-bianca-de-franco.jpg",
+    href: "/tecnologias/xerf-radiofrequencia",
+    shortName: "XERF",
   },
   {
     id: "linear-z-tech",
@@ -180,6 +186,8 @@ export const technologies: Technology[] = [
     description:
       "Lifting não cirúrgico com ultrassom microfocado de última geração, redefinindo o contorno do rosto e promovendo firmeza de forma indolor e sem downtime.",
     image: "/equipamentos/linear-z-dra-bianca-de-franco.jpg",
+    href: "/tecnologias/linear-z-ultrassom-microfocado",
+    shortName: "Linear Z",
   },
   {
     id: "pico-segundos",
@@ -237,7 +245,7 @@ export const concerns: Concern[] = [
   {
     id: "manchas",
     label: "Flacidez",
-    description: "Gerenciamento do envelhecimento com estimulo de colágeno através de tecnologias e injetáveis.",
+    description: "Gerenciamento do envelhecimento com estímulo de colágeno através de injetáveis e tecnologias como o ultrassom microfocado Linear Z e a radiofrequência XERF.",
     image: "/flacidez2.jpg",
   },
   {
@@ -255,7 +263,7 @@ export const concerns: Concern[] = [
   {
     id: "papada",
     label: "Papada",
-    description: "Técnicas de contorno facial para redefinir o ângulo do queixo e do pescoço.",
+    description: "Técnicas de contorno facial, como Linear Z e XERF, para redefinir o ângulo do queixo e do pescoço.",
     image: "/papada.jpg",
   },
 ];

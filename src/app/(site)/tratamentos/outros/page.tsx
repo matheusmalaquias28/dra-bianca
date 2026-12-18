@@ -8,7 +8,7 @@ import { ArrowIcon } from "@/components/icons";
 export const metadata: Metadata = {
   title: "Demais tratamentos",
   description:
-    "Lista completa dos procedimentos oferecidos: skinbooster, microagulhamento, MMP e laser capilar, lasers para manchas, rugas, tatuagem e cicatrizes, biópsia de lesões de pele e aplicações corporais.",
+    "Lista completa dos procedimentos oferecidos: ultrassom microfocado Linear Z, radiofrequência XERF, skinbooster, microagulhamento, MMP e laser capilar, lasers para manchas, rugas, tatuagem e cicatrizes, biópsia de lesões de pele e aplicações corporais.",
   alternates: { canonical: "/tratamentos/outros" },
   openGraph: { url: "/tratamentos/outros", title: "Demais tratamentos — Dra. Bianca De Franco" },
 };

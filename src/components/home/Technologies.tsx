@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import * as motion from "motion/react-client";
 import { LineReveal } from "@/components/site/ScrollFx";
 import { technologies } from "@/config/content";
@@ -51,6 +52,14 @@ export function Technologies() {
             <div className="relative flex flex-col p-6 sm:p-7">
               <h3 className="font-display text-2xl leading-tight font-semibold text-espresso">{t.name}</h3>
               <p className="mt-3 text-sm leading-relaxed text-espresso/65">{t.description}</p>
+              {t.href ? (
+                <Link
+                  href={t.href}
+                  className="mt-4 text-[0.75rem] font-semibold tracking-[0.14em] text-gold-deep uppercase underline-offset-4 group-hover:underline"
+                >
+                  Saiba mais sobre o {t.shortName ?? t.name}
+                </Link>
+              ) : null}
             </div>
           </motion.article>
         ))}

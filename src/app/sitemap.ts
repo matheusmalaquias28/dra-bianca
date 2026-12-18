@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/config/site";
 import { getAllPosts } from "@/lib/blog";
+import { techPages, techPath } from "@/config/tecnologias";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
@@ -15,6 +16,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${site.url}/links`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
   ];
 
+  const techRoutes: MetadataRoute.Sitemap = techPages.map((t) => ({
+    url: `${site.url}${techPath(t.slug)}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.9,
+  }));
+
   const posts = await getAllPosts();
   const postRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${site.url}/blog/${post.slug}`,
@@ -23,5 +31,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...postRoutes];
+  return [...staticRoutes, ...techRoutes, ...postRoutes];
 }

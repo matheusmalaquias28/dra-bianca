@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import * as motion from "motion/react-client";
 import { LineReveal, Parallax } from "@/components/site/ScrollFx";
 import { Marquee } from "@/components/site/Marquee";
@@ -9,7 +10,7 @@ import { clinics } from "@/config/site";
 import { technologies, xerfCelebrities, xerfHighlights } from "@/config/content";
 
 const ease = [0.22, 1, 0.36, 1] as const;
-const xerf = technologies.find((t) => t.id === "xerf")!;
+const xerfPage = technologies.find((t) => t.id === "xerf")?.href ?? "/tratamentos";
 
 /** Imagem quadrada (2147×2147) — o contêiner acompanha a proporção para a foto
  *  preencher a caixa inteira. O JPG do config segue em uso no grid de tecnologias. */
@@ -29,7 +30,7 @@ export function XerfSpotlight() {
 
       <div className="relative px-5 sm:px-8 lg:px-14">
         <p className="text-[0.6875rem] font-semibold tracking-[0.35em] text-gold uppercase">
-          Destaque · Tecnologia exclusiva
+          Destaque · XERF Radiofrequência
         </p>
 
         <LineReveal
@@ -50,7 +51,7 @@ export function XerfSpotlight() {
             >
               <Image
                 src={xerfProductShot}
-                alt="XERF — radiofrequência"
+                alt="XERF — radiofrequência para flacidez com a Dra. Bianca De Franco"
                 fill
                 sizes="(min-width:1024px) 45vw, 90vw"
                 className="object-cover"
@@ -78,7 +79,10 @@ export function XerfSpotlight() {
         ) : null}
 
         <div className="lg:col-span-6 lg:pl-6">
-          <p className="max-w-lg text-[1.0625rem] leading-relaxed text-cloud/70">{xerf.description}</p>
+          <p className="max-w-lg text-[1.0625rem] leading-relaxed text-cloud/70">
+            O XERF é uma radiofrequência que estimula colágeno e promove firmeza, com conforto e
+            sem tempo de recuperação. Disponível com a Dra. Bianca De Franco em Ipanema e Niterói.
+          </p>
 
           <ul className="mt-10 border-t border-cloud/12">
             {xerfHighlights.map((item, i) => (
@@ -98,10 +102,16 @@ export function XerfSpotlight() {
             ))}
           </ul>
 
-          <div className="mt-10 flex justify-center lg:justify-start">
+          <div className="mt-10 flex flex-col items-center gap-5 sm:flex-row lg:justify-start">
             <Button href={clinics[0].whatsapp} variant="light" className="hover:text-espresso!">
-              Quero saber mais sobre o XERF
+              Agendar avaliação de XERF
             </Button>
+            <Link
+              href={xerfPage}
+              className="text-[0.8125rem] font-medium tracking-[0.14em] text-cloud/75 uppercase underline-offset-4 transition-colors hover:text-gold hover:underline"
+            >
+              Tudo sobre o XERF
+            </Link>
           </div>
         </div>
       </div>

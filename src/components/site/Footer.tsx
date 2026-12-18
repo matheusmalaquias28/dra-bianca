@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Wordmark } from "@/components/brand/Wordmark";
 import { iconMap } from "@/components/icons";
 import { site, nav, clinics, socialLinks } from "@/config/site";
+import { techPages, techPath } from "@/config/tecnologias";
 
 export function Footer() {
   return (
@@ -36,6 +37,13 @@ export function Footer() {
             <Link key={item.href} href={item.href} className="group flex items-center gap-2 py-1 transition-colors hover:text-gold">
               <span className="h-px w-0 bg-gold transition-all duration-500 group-hover:w-4" />
               {item.label}
+            </Link>
+          ))}
+          <p className="mt-5 mb-1 text-[0.6875rem] tracking-[0.2em] text-cloud/35 uppercase">Tecnologias</p>
+          {techPages.map((t) => (
+            <Link key={t.slug} href={techPath(t.slug)} className="group flex items-center gap-2 py-1 transition-colors hover:text-gold">
+              <span className="h-px w-0 bg-gold transition-all duration-500 group-hover:w-4" />
+              {t.fullName}
             </Link>
           ))}
         </FooterColumn>

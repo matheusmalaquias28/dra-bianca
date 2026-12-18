@@ -8,7 +8,7 @@ export const site = {
   /** Trocar pelo domínio final antes do deploy de produção. */
   url: "https://biancadefranco.com.br",
   description:
-    "Dra. Bianca De Franco — dermatologista pela SBD, especialista em cabelos, beleza natural e autoestima. Agendamentos nas clínicas do Ipanema e de Niterói.",
+    "Dra. Bianca De Franco — dermatologista pela SBD, especialista em cabelos, beleza natural e autoestima. Tecnologias Linear Z (ultrassom microfocado) e XERF (radiofrequência) nas clínicas de Ipanema e Niterói.",
   /** Imagem social (Open Graph / Twitter). É a mesma imagem de fundo da hero desktop. */
   ogImage: "/images/bg-desktop-dra-bianca-de-franco.jpg",
   ogImageWidth: 2643,
@@ -34,6 +34,15 @@ export const keywords = [
   "skinbooster",
   "rejuvenescimento facial",
   "ultrassom microfocado",
+  "Linear Z",
+  "Linear Z Ipanema",
+  "Linear Z Niterói",
+  "XERF",
+  "XERF radiofrequência",
+  "XERF Ipanema",
+  "XERF Niterói",
+  "radiofrequência",
+  "flacidez",
   "SBD",
 ];
 

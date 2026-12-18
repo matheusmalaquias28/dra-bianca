@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { OtherTreatmentsList } from "@/components/site/OtherTreatmentsList";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
@@ -8,7 +9,7 @@ import { treatments, treatmentCategories, technologies } from "@/config/content"
 
 export const metadata: Metadata = {
   title: "Tratamentos",
-  description: "Tratamentos dermatológicos e estéticos para rosto, cabelo e pele: tricologia, ultrassom microfocado, toxina botulínica, preenchimento, bioestimulador de colágeno e lasers.",
+  description: "Tratamentos dermatológicos e estéticos para rosto, cabelo e pele: tricologia, ultrassom microfocado Linear Z, radiofrequência XERF, toxina botulínica, preenchimento, bioestimulador de colágeno e lasers.",
   alternates: { canonical: "/tratamentos" },
   openGraph: { url: "/tratamentos", title: "Tratamentos — Dra. Bianca De Franco" },
 };
@@ -82,6 +83,14 @@ export default function TratamentosPage() {
                 />
                 <h3 className="mt-5 font-display text-lg font-medium text-cloud">{tech.name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-cloud/55">{tech.description}</p>
+                {tech.href ? (
+                  <Link
+                    href={tech.href}
+                    className="mt-4 inline-block text-[0.75rem] font-medium tracking-[0.14em] text-gold uppercase underline-offset-4 hover:underline"
+                  >
+                    Saiba mais sobre o {tech.shortName ?? tech.name}
+                  </Link>
+                ) : null}
               </InViewItem>
             ))}
           </InViewGroup>
